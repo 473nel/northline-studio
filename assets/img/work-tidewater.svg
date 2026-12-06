@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Cover artwork for Tidewater Books: stacked book spines in warm colours">
+  <rect width="640" height="400" fill="#f3ece2"/>
+  <rect x="96" y="292" width="448" height="26" rx="3" fill="#1c1c1c"/>
+  <rect x="110" y="258" width="360" height="30" rx="3" fill="#8c3b2e"/>
+  <rect x="110" y="258" width="14" height="30" fill="#f3ece2" opacity="0.45"/>
+  <rect x="140" y="220" width="300" height="34" rx="3" fill="#2f5d50"/>
+  <rect x="140" y="220" width="14" height="34" fill="#f3ece2" opacity="0.45"/>
+  <rect x="170" y="184" width="250" height="32" rx="3" fill="#c9a227"/>
+  <rect x="170" y="184" width="14" height="32" fill="#f3ece2" opacity="0.5"/>
+  <rect x="200" y="150" width="190" height="30" rx="3" fill="#1f4fd8"/>
+  <rect x="200" y="150" width="14" height="30" fill="#f3ece2" opacity="0.5"/>
+  <circle cx="520" cy="120" r="46" fill="#8c3b2e" opacity="0.18"/>
+  <circle cx="520" cy="120" r="26" fill="#8c3b2e" opacity="0.35"/>
+</svg>

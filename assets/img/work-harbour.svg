@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Cover artwork for Harbour Health: layered blue shapes suggesting water and a cross">
+  <rect width="640" height="400" fill="#0e3350"/>
+  <path d="M0 300c120-40 200 30 320 0s200-60 320-20v120H0z" fill="#155e86"/>
+  <path d="M0 340c140-30 220 20 340-10s180-40 300-10v80H0z" fill="#1d7fa6"/>
+  <circle cx="500" cy="120" r="58" fill="#e9f4f7" opacity="0.9"/>
+  <rect x="470" y="92" width="16" height="56" rx="4" fill="#0e3350"/>
+  <rect x="450" y="112" width="56" height="16" rx="4" fill="#0e3350"/>
+</svg>
