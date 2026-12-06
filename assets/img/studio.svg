@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" role="img" aria-label="Two desks facing each other with monitors and a shared lamp">
+  <rect width="480" height="400" rx="18" fill="#f2f1ec"/>
+  <rect x="0" y="286" width="480" height="114" fill="#e4e1d7"/>
+  <rect x="48" y="236" width="150" height="12" rx="4" fill="#101a2b"/>
+  <rect x="72" y="160" width="102" height="66" rx="6" fill="#101a2b"/>
+  <rect x="80" y="168" width="86" height="50" rx="3" fill="#1f4fd8"/>
+  <rect x="60" y="226" width="8" height="14" fill="#101a2b"/>
+  <rect x="178" y="226" width="8" height="14" fill="#101a2b"/>
+  <rect x="282" y="236" width="150" height="12" rx="4" fill="#101a2b"/>
+  <rect x="306" y="160" width="102" height="66" rx="6" fill="#101a2b"/>
+  <rect x="314" y="168" width="86" height="50" rx="3" fill="#fbfaf7"/>
+  <rect x="322" y="176" width="60" height="5" rx="2.5" fill="#c9cfda"/>
+  <rect x="322" y="188" width="44" height="5" rx="2.5" fill="#c9cfda"/>
+  <rect x="322" y="200" width="52" height="5" rx="2.5" fill="#c9cfda"/>
+  <rect x="294" y="226" width="8" height="14" fill="#101a2b"/>
+  <rect x="412" y="226" width="8" height="14" fill="#101a2b"/>
+  <path d="M240 96v58" stroke="#101a2b" stroke-width="3"/>
+  <path d="M214 96h52l-10-26h-32z" fill="#101a2b"/>
+  <circle cx="240" cy="164" r="9" fill="#ffd166"/>
+  <circle cx="240" cy="164" r="26" fill="#ffd166" opacity="0.18"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" role="img" aria-label="A layout grid with three columns and one highlighted card">
+  <rect width="520" height="420" rx="18" fill="#101a2b"/>
+  <rect x="36" y="36" width="448" height="348" rx="10" fill="#fbfaf7"/>
+  <rect x="60" y="60" width="120" height="12" rx="6" fill="#101a2b"/>
+  <rect x="60" y="84" width="200" height="8" rx="4" fill="#c9cfda"/>
+  <rect x="60" y="112" width="120" height="150" rx="8" fill="#e8eaf0"/>
+  <rect x="196" y="112" width="120" height="150" rx="8" fill="#e8eaf0"/>
+  <rect x="332" y="112" width="120" height="150" rx="8" fill="#1f4fd8"/>
+  <rect x="348" y="128" width="88" height="8" rx="4" fill="#fbfaf7" opacity="0.85"/>
+  <rect x="348" y="146" width="64" height="8" rx="4" fill="#fbfaf7" opacity="0.55"/>
+  <rect x="348" y="164" width="76" height="8" rx="4" fill="#fbfaf7" opacity="0.55"/>
+  <rect x="60" y="286" width="200" height="10" rx="5" fill="#c9cfda"/>
+  <rect x="60" y="308" width="150" height="10" rx="5" fill="#dfe3ea"/>
+  <circle cx="392" cy="300" r="26" fill="none" stroke="#101a2b" stroke-width="3"/>
+  <path d="M382 300h20M392 290v20" stroke="#101a2b" stroke-width="3" stroke-linecap="round"/>
+</svg>
